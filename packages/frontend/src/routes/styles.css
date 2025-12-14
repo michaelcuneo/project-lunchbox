@@ -1,0 +1,79 @@
+:root {
+  --bg: #07070c;
+  --bg-2: #0e0e16;
+  --neon: #00eaff;
+  --neon-soft: #00eaff55;
+  --text: #e6e6ff;
+  --text-dim: #9898ba;
+  --accent: #7f40ff;
+  --accent-glow: 0 0 30px #7f40ff;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: var(--neon);
+}
+
+button {
+  background: var(--accent);
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-shadow: var(--accent-glow);
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* ============ RESPONSIVE BREAKPOINTS ============ */
+
+@media (max-width: 1024px) {
+  body {
+    padding: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p, .desc {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+}
